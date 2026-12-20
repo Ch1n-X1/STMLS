@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "output_dir": "../../predictions/example_run",
+  "method_file": "../../selection/example_group/selected_method.json",
+  "runtime": {
+    "device": "auto",
+    "workers": "auto",
+    "threads_per_worker": 4
+  },
+  "pairs": [
+    {
+      "pair_id": "known_1__known_2",
+      "left": {"path": "../../prepared/known_1", "source_id": "known_1"},
+      "right": {"path": "../../prepared/known_2", "source_id": "known_2"},
+      "queries": [
+        {"query_id": "middle", "n_points": 5000, "t": 0.5}
+      ]
+    }
+  ]
+}

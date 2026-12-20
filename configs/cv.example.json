@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "output_dir": "../../selection/example_group",
+  "group_id": "known_group",
+  "method": {
+    "d_1": 64,
+    "d_2": 256,
+    "depth_refinement": true,
+    "planar": false
+  },
+  "runtime": {"device": "auto", "threads_per_worker": 4},
+  "matching_dims": 3,
+  "graph_dims": 3,
+  "sections": [
+    {"path": "../../prepared/known_1", "source_id": "known_1"},
+    {"path": "../../prepared/known_2", "source_id": "known_2"},
+    {"path": "../../prepared/known_3", "source_id": "known_3"},
+    {"path": "../../prepared/known_4", "source_id": "known_4"}
+  ],
+  "folds": [
+    {"fold_id": "cv_123", "left": "known_1", "validation": "known_2", "right": "known_3"},
+    {"fold_id": "cv_234", "left": "known_2", "validation": "known_3", "right": "known_4"}
+  ]
+}

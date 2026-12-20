@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use STMLS in your research, please cite the accompanying manuscript."
+title: "STMLS"
+type: software
+authors:
+  - name: STMLS contributors
+repository-code: "https://github.com/Ch1n-X1/STMLS"
+license: MIT
+version: "0.2.0"
+preferred-citation:
+  type: unpublished
+  title: "STMLS reconstructs continuous 3D tissue from sparse spatial transcriptomic sections"
+  authors:
+    - family-names: Chen
+      given-names: Xi
+    - family-names: Zhang
+      given-names: Shuqin
+  year: 2026
